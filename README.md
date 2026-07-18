@@ -64,5 +64,5 @@ Portfólio desenvolvido para apresentar meus projetos, conhecimentos e serviços
 ## Contato
 
 * [Portfólio profissional](https://portfolio-luan-one.vercel.app/)
-* **LinkedIn:** https://www.linkedin.com/in/luan-salles-pinheiro-da-costa-440a59250
+* **LinkedIn:** https://www.linkedin.com/in/luan-salles/
 * **E-mail:** [luanspctrabalho@gmail.com](mailto:luanspctrabalho@gmail.com)

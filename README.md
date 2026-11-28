@@ -1,68 +1,29 @@
-# Olá, eu sou o Luan Salles 👋
-
-Sou estudante de Ciência da Computação e desenvolvedor web em Niterói, Rio de Janeiro.
-
-Desenvolvo sites e sistemas para profissionais e pequenos negócios, transformando necessidades reais em soluções digitais organizadas, responsivas e fáceis de utilizar.
-
-Atualmente, estou desenvolvendo o **FuteGestão CT**, um sistema de gestão para centros de futevôlei.
-
-## Projetos em destaque
-
-### ⚽ FuteGestão CT
-
-Sistema interno para auxiliar proprietários e administradores de centros de futevôlei na gestão de alunos, planos, pagamentos, presenças, aulas, equipe e informações financeiras.
-
-**Tecnologias:** React, JavaScript, Tailwind CSS, Node.js, Express, Prisma e PostgreSQL.
-
-> Projeto em desenvolvimento. O código principal será mantido privado durante a fase de validação do produto.
-
-### 🌱 Alquimia do Bonsai
-
-Site desenvolvido para apresentar produtos, informações e canais de contato de um negócio especializado em bonsais e pré-bonsais.
-
-### 💻 Portfólio profissional
-
-Portfólio desenvolvido para apresentar meus projetos, conhecimentos e serviços de desenvolvimento web.
-
-[Conheça meu portfólio](https://portfolio-luan-one.vercel.app/)
-
-## Tecnologias
-
-### Front-end
-
-* HTML
-* CSS
-* JavaScript
-* React
-* Tailwind CSS
-* Vite
-
-### Back-end e banco de dados
-
-* Node.js
-* Express
-* Prisma
-* PostgreSQL
-* SQLite
-* Supabase
-
-### Ferramentas e conhecimentos
-
-* Git e GitHub
-* APIs REST
-* Python
-* Design responsivo
-* Deploy de aplicações web
-
-## Atualmente
-
-* Cursando Ciência da Computação;
-* desenvolvendo o FuteGestão CT;
-* aprimorando meus conhecimentos em desenvolvimento web full stack;
-* desenvolvendo soluções digitais para profissionais e pequenos negócios.
-
-## Contato
-
-* [Portfólio profissional](https://portfolio-luan-one.vercel.app/)
-* **LinkedIn:** https://www.linkedin.com/in/luan-salles/
-* **E-mail:** [luanspctrabalho@gmail.com](mailto:luanspctrabalho@gmail.com)
+Olá, eu sou o Luan Salles 👋
+Desenvolvedor web júnior | React • JavaScript • Node.js | Estudante de Ciência da Computação
+📍 Niterói, RJ · Experiência anterior em Service Desk N1 e monitoramento NOC
+Desenvolvo sites e aplicações web voltados a necessidades reais, da interface responsiva à integração com dados e publicação. Também atuei em suporte de TI, com atendimento a usuários, acompanhamento de chamados e análise de ocorrências.
+Projetos em destaque
+🌱 Alquimia do Bonsai — site institucional e catálogo
+Site bilíngue com catálogo, canais de contato e conteúdo administrável.
+Stack: HTML, CSS, JavaScript, Supabase (Auth, Database e Storage) e Vercel.
+🔗 Ver site · Repositório
+💻 Vulan — site comercial de serviços web
+Site para apresentação de serviços, projetos e orçamentos, com páginas institucionais e integração de contato.
+Stack: Next.js, React, TypeScript, JavaScript e Vercel.
+🔗 Ver site · Repositório
+⚽ FuteGestão CT — sistema em desenvolvimento
+Aplicação para gestão de alunos, turmas, presença, planos e pagamentos de centros de futevôlei.
+Stack: React, Node.js, Express, Prisma e PostgreSQL.
+O projeto está em desenvolvimento e o código principal permanece privado durante a validação. [Adicionar capturas ou vídeo de demonstração quando disponíveis.]
+Tecnologias
+Front-end: JavaScript, React, HTML, CSS, Tailwind CSS, Vite
+Back-end e dados: Node.js, Express, SQL, PostgreSQL, SQLite, Supabase, Prisma
+Ferramentas: Git/GitHub, APIs REST, Vercel, Linux e Docker (contato prático)
+Conhecimentos complementares: Python; suporte N1, NOC e troubleshooting
+Experiência anterior
+Estagiei na Engelmig Energia (ago/2023–ago/2024), com Service Desk N1, atendimento, triagem de chamados e monitoramento NOC de telemetria e câmeras veiculares em operação ligada à ENEL.
+Contato
+🔗 LinkedIn
+📧 luanspctrabalho@gmail.com
+🌐 Site Vulan
+Nota de atualização: substituir texto entre colchetes após incluir uma demonstração real. Não declarar experiência profissional remunerada, certificações, métricas ou resultados que não possam ser comprovados.

@@ -1,29 +1,89 @@
-Olá, eu sou o Luan Salles 👋
-Desenvolvedor web júnior | React • JavaScript • Node.js | Estudante de Ciência da Computação
-📍 Niterói, RJ · Experiência anterior em Service Desk N1 e monitoramento NOC
-Desenvolvo sites e aplicações web voltados a necessidades reais, da interface responsiva à integração com dados e publicação. Também atuei em suporte de TI, com atendimento a usuários, acompanhamento de chamados e análise de ocorrências.
-Projetos em destaque
-🌱 Alquimia do Bonsai — site institucional e catálogo
-Site bilíngue com catálogo, canais de contato e conteúdo administrável.
-Stack: HTML, CSS, JavaScript, Supabase (Auth, Database e Storage) e Vercel.
-🔗 Ver site · Repositório
-💻 Vulan — site comercial de serviços web
-Site para apresentação de serviços, projetos e orçamentos, com páginas institucionais e integração de contato.
-Stack: Next.js, React, TypeScript, JavaScript e Vercel.
-🔗 Ver site · Repositório
-⚽ FuteGestão CT — sistema em desenvolvimento
-Aplicação para gestão de alunos, turmas, presença, planos e pagamentos de centros de futevôlei.
-Stack: React, Node.js, Express, Prisma e PostgreSQL.
-O projeto está em desenvolvimento e o código principal permanece privado durante a validação. [Adicionar capturas ou vídeo de demonstração quando disponíveis.]
-Tecnologias
-Front-end: JavaScript, React, HTML, CSS, Tailwind CSS, Vite
-Back-end e dados: Node.js, Express, SQL, PostgreSQL, SQLite, Supabase, Prisma
-Ferramentas: Git/GitHub, APIs REST, Vercel, Linux e Docker (contato prático)
-Conhecimentos complementares: Python; suporte N1, NOC e troubleshooting
-Experiência anterior
-Estagiei na Engelmig Energia (ago/2023–ago/2024), com Service Desk N1, atendimento, triagem de chamados e monitoramento NOC de telemetria e câmeras veiculares em operação ligada à ENEL.
-Contato
-🔗 LinkedIn
-📧 luanspctrabalho@gmail.com
-🌐 Site Vulan
-Nota de atualização: substituir texto entre colchetes após incluir uma demonstração real. Não declarar experiência profissional remunerada, certificações, métricas ou resultados que não possam ser comprovados.
+
+# Olá, eu sou o Luan Salles! 👋
+
+### Desenvolvedor Web | React • JavaScript • Node.js
+
+📍 Niterói, RJ | 🎓 Ciência da Computação — Estácio de Sá (em andamento)
+
+Sou estudante de **Ciência da Computação** e desenvolvo sites e aplicações web voltados para necessidades reais de pessoas e pequenos negócios.
+
+Tenho experiência profissional em **suporte de TI (Service Desk N1 e NOC)** e venho ampliando minha atuação em desenvolvimento web por meio de projetos próprios.
+
+---
+
+## 🚀 Projetos em destaque
+
+### 🌱 Alquimia do Bonsai
+
+Site bilíngue para apresentação da marca, catálogo de bonsais e pré-bonsais, contato pelo WhatsApp e gerenciamento de conteúdo com Supabase.
+
+**Tecnologias:** HTML, CSS, JavaScript e Supabase.
+
+- 🌐 [Ver site](https://alquimiadobonsai.com/)
+- 💻 [Ver código no GitHub](https://github.com/LuanSalles/alquimia-do-bonsai)
+
+### 💻 Vulan — Criação de Sites
+
+Site comercial de uma iniciativa de desenvolvimento web para pequenos negócios, com apresentação de serviços, cases e formulário de orçamento.
+
+**Tecnologias:** React, Next.js, TypeScript e Vercel.
+
+- 🌐 [Ver site](https://portfolio-luan-one.vercel.app/)
+- 💻 [Ver código no GitHub](https://github.com/LuanSalles/portfolio-luan-salles)
+
+### ⚽ FuteGestão CT — Em desenvolvimento
+
+Sistema web para gestão de centros de futevôlei, com recursos para alunos, turmas, presenças, planos e pagamentos.
+
+**Tecnologias:** React, Node.js, Express, Prisma e PostgreSQL.
+
+> Projeto em desenvolvimento. O código principal está privado durante a fase de validação.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+**Front-end**
+- HTML, CSS, JavaScript e TypeScript
+- React, Next.js, Tailwind CSS e Vite
+
+**Back-end e bancos de dados**
+- Node.js, Express e Python
+- SQL, PostgreSQL, SQLite, Prisma e Supabase
+
+**Ferramentas**
+- Git e GitHub
+- APIs REST
+- Vercel, Docker e Linux
+
+---
+
+## 💼 Experiência profissional
+
+### Engelmig Energia — Estagiário de TI
+**Agosto de 2023 a agosto de 2024**
+
+- Atendimento de Service Desk N1 por telefone, e-mail e chat.
+- Registro, acompanhamento e escalonamento de chamados.
+- Monitoramento NOC em operação relacionada à ENEL.
+- Apoio na investigação de incidentes e elaboração de relatórios.
+
+### Alquimia do Bonsai — Supervisão comercial e administrativa
+**2019 a 2022**
+
+- Atendimento ao cliente, vendas e rotinas administrativas.
+- Controle de estoque, inventário e fechamento de caixa.
+
+---
+
+## 🎯 Objetivo profissional
+
+Busco oportunidades como **Desenvolvedor Web Júnior, Front-end Júnior ou Estagiário em Tecnologia**. Também considero posições de **suporte a sistemas**, nas quais posso combinar minha experiência técnica e operacional.
+
+---
+
+## 📫 Contato
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/luan-salles/)
+- 🌐 [Site da Vulan](https://portfolio-luan-one.vercel.app/)
+- 📧 [E-mail profissional](mailto:luanspctrabalho@gmail.com)

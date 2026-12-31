@@ -26,10 +26,10 @@ Site bilíngue para apresentação da marca, catálogo de bonsais e pré-bonsais
 
 Site comercial de uma iniciativa de desenvolvimento web para pequenos negócios, com apresentação de serviços, cases e formulário de orçamento.
 
-**Tecnologias:** React, Next.js, TypeScript e Vercel.
+**Tecnologias:** HTML, CSS e Cloudflare Pages.
 
-- 🌐 [Ver site](https://portfolio-luan-one.vercel.app/)
-- 💻 [Ver código no GitHub](https://github.com/LuanSalles/portfolio-luan-salles)
+- 🌐 [Ver site comercial](https://vulan.pages.dev/)
+- 🌐 [Ver portfólio pessoal](https://portfolio-luan-one.vercel.app/)
 
 ### ⚽ FuteGestão CT — Em desenvolvimento
 
@@ -38,6 +38,13 @@ Sistema web para gestão de centros de futevôlei, com recursos para alunos, tur
 **Tecnologias:** React, Node.js, Express, Prisma e PostgreSQL.
 
 > Projeto em desenvolvimento. O código principal está privado durante a fase de validação.
+
+---
+
+## 🎮 Jogos e experimentos pessoais
+
+- [Nova Cidade Zero](https://nova-cidade-zero.spc-luan.chatgpt.site) — protótipo de jogo urbano.
+- [Cidade Sem Lei](https://cidade-sem-lei-jogo.spc-luan.chatgpt.site) — protótipo de jogo urbano.
 
 ---
 
@@ -85,5 +92,6 @@ Busco oportunidades como **Desenvolvedor Web Júnior, Front-end Júnior ou Estag
 ## 📫 Contato
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/luan-salles/)
-- 🌐 [Site da Vulan](https://portfolio-luan-one.vercel.app/)
+- 🌐 [Site da Vulan](https://vulan.pages.dev/)
+- 🌐 [Portfólio profissional](https://portfolio-luan-one.vercel.app/)
 - 📧 [E-mail profissional](mailto:luanspctrabalho@gmail.com)
